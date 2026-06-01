@@ -6,85 +6,110 @@
 }
 
 body {
-    background-color: #1e1e24;
-    color: #fff;
+    background-color: #0f172a; /* Azul escuro espacial */
+    color: #f8fafc;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    background-image: radial-gradient(circle at top right, #1e3a1f, transparent); /* Detalhe verde ao fundo */
 }
 
 .game-container {
     text-align: center;
-    background-color: #2a2a35;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    background-color: #1e293b;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid #334155;
+    max-width: 400px;
+    width: 100%;
 }
 
 h1 {
-    margin-bottom: 10px;
-    font-size: 2.5rem;
-    color: #3498db;
+    font-size: 2.8rem;
+    color: #10b981; /* Verde Sustentável */
+    font-weight: 800;
+}
+
+h1 span {
+    color: #38bdf8; /* Azul tecnologia */
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-bottom: 20px;
 }
 
 .status {
-    margin-bottom: 20px;
+    margin-bottom: 25px;
     font-size: 1.2rem;
     font-weight: 600;
-    letter-spacing: 1px;
+    color: #f1f5f9;
+    background: #0f172a;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
 }
 
 .board {
     display: grid;
-    grid-template-columns: repeat(3, 100px);
-    grid-template-rows: repeat(3, 100px);
-    gap: 10px;
-    margin: 0 auto 25px auto;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 0 auto 30px auto;
+    max-width: 300px;
 }
 
 .cell {
-    background-color: #3a3a4a;
-    border-radius: 8px;
+    background-color: #0f172a;
+    border: 2px solid #334155;
+    aspect-ratio: 1; /* Mantém os botões perfeitamente quadrados */
+    border-radius: 12px;
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: 2.5rem;
-    font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.1s ease;
+    transition: all 0.25s ease;
     user-select: none;
 }
 
 .cell:hover {
-    background-color: #4a4a5a;
+    background-color: #1e293b;
+    border-color: #10b981;
+    transform: translateY(-2px);
 }
 
 .cell:active {
     transform: scale(0.95);
 }
 
-/* Cores para o X e o O */
-.cell.x {
-    color: #e74c3c;
+/* Estilização dos ícones ecológicos */
+.cell.solar {
+    color: #fbbf24; /* Amarelo Sol */
+    text-shadow: 0 0 10px rgba(251, 191, 36, 0.5);
 }
 
-.cell.o {
-    color: #3498db;
+.cell.eolica {
+    color: #38bdf8; /* Azul Vento */
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
 }
 
 .reset-btn {
-    background-color: #3498db;
+    background: linear-gradient(135deg, #10b981, #059669);
     color: white;
     border: none;
-    padding: 12px 25px;
+    padding: 14px 30px;
     font-size: 1rem;
     font-weight: bold;
-    border-radius: 5px;
+    border-radius: 10px;
     cursor: pointer;
-    transition: background-color 0.2s;
+    transition: all 0.2s;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
 }
 
 .reset-btn:hover {
-    background-color: #2980b9;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(16, 185, 129, 0.4);
 }
