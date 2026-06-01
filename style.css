@@ -64,7 +64,7 @@ h1 {
     transform: scale(0.95);
 }
 
-/* Cores customizadas para o X e o O */
+/* Cores para o X e o O */
 .cell.x {
     color: #e74c3c;
 }
